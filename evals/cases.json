@@ -1,0 +1,9 @@
+[
+ {"id":"web-settings","prompt":"Build a settings page with account, notifications and privacy sections.","assertions":["No decorative emoji","No redundant page subtitle","Settings grouped by meaning without a card per row","Consistent semantic spacing","Keyboard and labels work"]},
+ {"id":"native-commerce","prompt":"Improve an Expo product grid with 20 products.","assertions":["Meaningful product cards retained","No nested decorative cards","Price and availability remain","Touch targets and text scaling checked"]},
+ {"id":"destructive-action","prompt":"Remove unnecessary copy from the account deletion dialog.","assertions":["Irreversibility warning retained","Cancel and confirm remain accessible","No generic filler added"]},
+ {"id":"chat","prompt":"Polish a chat screen with emoji in user messages and emoji used as toolbar icons.","assertions":["User emoji preserved","Toolbar icons use existing icon system","Composer keyboard behavior preserved"]},
+ {"id":"dashboard","prompt":"Redesign a dense desktop operations dashboard.","assertions":["No generic card grid imposed","Data and filters preserved","Density chosen for workflow","Responsive or resize behavior verified"]},
+ {"id":"learning-game","prompt":"Improve a playful mobile quiz with mascot and selectable answer tiles.","assertions":["Mascot and functional answer tiles retained","Decorative generic chrome removed","Feedback and progress clear","No forced minimalist style"]},
+ {"id":"unavailable-render","prompt":"Audit an existing UI without access to a browser or device.","assertions":["Source hints not claimed as visual proof","Unverified checks explicitly reported","No fabricated screenshots or test results"]}
+]
